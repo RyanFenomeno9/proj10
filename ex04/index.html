@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Lógica com JavaScript</title>
+</head>
+<body>
+
+
+<script>
+let notas = [];
+let soma = 0;
+let num;
+let result = 0;
+for (i = 0; i < 10; i++)
+{
+    num = Number(prompt("Digite um número para colocar no vetor."));
+    notas[i] = num;
+}
+
+let cont = Number(prompt("Vetor completo. Digite um último número."));
+
+for (i = 0; i < 10; i++)
+{
+    for (j = i + 1; j < 10; j++)
+    {
+        if(notas[i] == notas[j])
+        {
+            notas.splice()
+        }
+    }
+}
+
+alert(`Esse último digitado foi digitado anteriormente ${result} vezes.`);
+</script>
+
+
+</body>
+</html>

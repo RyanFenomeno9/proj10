@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Lógica com JavaScript</title>
+</head>
+<body>
+
+
+<script>
+let arr = [];
+let result = "";
+
+for(i = 0; i < 7; i++)
+{
+    let numeroInteiro = Math.floor(Math.random() * 10) + 1;
+    arr[i] = numeroInteiro;
+
+    result = result + `\n${arr[i]}`;
+}
+
+alert(`Os 7 números gerados foram: ${result}.`);
+</script>
+
+
+</body>
+</html>
